@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smileframe Studio · Websites for independent dental practices</title>
+<meta name="description" content="Smileframe Studio designs fast, modern websites for independent dental practices in the US and Europe. See your new site before you pay.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --canvas:#F3F4F6; --surface:#FFFFFF; --ink:#0F1420; --ink-soft:#4A5366;
+  --accent:#2448D8; --accent-ink:#FFFFFF; --line:#DCE0E8;
+  --dark:#0E1426; --dark-ink:#EEF1F8; --dark-soft:#A9B3CC; --accent-on-dark:#8FA6FF;
+  --r:18px; --gutter:clamp(20px,5vw,64px); --section:clamp(72px,11vw,150px);
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:Geist,system-ui,sans-serif;background:var(--canvas);color:var(--ink);line-height:1.6;font-size:1.0625rem;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 var(--gutter)}
+h1,h2,h3{line-height:1.02;letter-spacing:-0.035em;text-wrap:balance;font-weight:650}
+p{text-wrap:pretty}
+.eyebrow{font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--accent)}
+.btn{display:inline-flex;align-items:center;gap:.5em;padding:.95em 1.5em;border-radius:999px;font-weight:600;text-decoration:none;transition:transform .2s ease, background .2s}
+.btn--primary{background:var(--accent);color:var(--accent-ink)}
+.btn--primary:hover{transform:translateY(-2px)}
+.btn--ghost{border:1.5px solid currentColor}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+
+/* nav */
+nav{position:fixed;inset:0 0 auto;z-index:20;padding:18px 0;transition:background .3s, box-shadow .3s}
+nav.scrolled{background:rgba(243,244,246,.9);backdrop-filter:blur(12px);box-shadow:0 1px 0 var(--line)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center}
+.logo{font-weight:700;letter-spacing:-.02em;text-decoration:none;display:flex;align-items:center;gap:.55em}
+.logo-mark{width:26px;height:26px;border-radius:8px;background:var(--accent);position:relative}
+.logo-mark::after{content:"";position:absolute;left:6px;right:6px;bottom:7px;height:7px;border:2.5px solid #fff;border-top:0;border-radius:0 0 10px 10px}
+nav ul{display:flex;gap:28px;list-style:none;padding:0;font-size:.95rem}
+nav ul a{text-decoration:none;color:var(--ink-soft)}
+nav ul a:hover{color:var(--ink)}
+@media(max-width:760px){nav ul{display:none}nav .btn{padding:.7em 1.1em;font-size:.9rem}}
+.btn{white-space:nowrap}
+
+/* hero — layered planes */
+.hero{min-height:100svh;position:relative;overflow:hidden;display:grid;align-items:center;padding:120px 0 80px}
+.plane{position:absolute;pointer-events:none;will-change:transform}
+.plane--grid{inset:-10%;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:64px 64px;mask-image:radial-gradient(ellipse at 70% 40%,#000 20%,transparent 70%);opacity:.7}
+.plane--browser{right:-7%;top:20%;width:min(42vw,600px);aspect-ratio:4/3}
+.plane--card{right:5%;bottom:11%;width:min(20vw,240px)}
+.browser{width:100%;height:100%;background:var(--surface);border-radius:var(--r);box-shadow:0 40px 80px -30px rgba(15,20,32,.35),0 0 0 1px var(--line);overflow:hidden;display:flex;flex-direction:column}
+.browser-bar{height:38px;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:7px;padding:0 14px}
+.browser-bar i{width:10px;height:10px;border-radius:50%;background:var(--line)}
+.browser-body{flex:1;display:grid;grid-template-columns:1.2fr 1fr;gap:18px;padding:26px}
+.sk{background:#EDF0F5;border-radius:10px}
+.sk-title{height:34px;width:85%;background:var(--ink);opacity:.9;border-radius:8px}
+.sk-line{height:10px;border-radius:6px;background:#E3E7EE;margin-top:10px}
+.sk-btn{height:34px;width:46%;border-radius:999px;background:var(--accent);margin-top:20px}
+.sk-photo{border-radius:14px;background:linear-gradient(160deg,#C9D4FF,#2448D8 120%)}
+.stat-card{background:var(--dark);color:var(--dark-ink);border-radius:16px;padding:20px 22px;box-shadow:0 30px 60px -20px rgba(14,20,38,.5)}
+.stat-card b{display:block;font-size:2.2rem;letter-spacing:-.04em;line-height:1}
+.stat-card span{font-size:.85rem;color:var(--dark-soft)}
+.hero>.wrap{width:100%}
+.hero-copy{position:relative;z-index:2;max-width:560px}
+.hero h1{font-size:clamp(2.6rem,6.2vw,5.4rem);margin:18px 0 22px}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p.lead{font-size:1.2rem;color:var(--ink-soft);max-width:48ch}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+@media(max-width:900px){
+  .plane--browser{position:relative;right:auto;top:auto;width:100%;margin-top:48px}
+  .plane--card{display:none}
+  .hero{display:flex;flex-direction:column;padding-top:110px}
+  .hero>.wrap{order:-1;width:100%}
+  .plane--browser{width:calc(100% - 2*var(--gutter));align-self:center}
+}
+
+section{padding:var(--section) 0}
+.section-head{max-width:640px;margin-bottom:56px}
+.section-head h2{font-size:clamp(2rem,4.4vw,3.4rem);margin-top:14px}
+.section-head p{color:var(--ink-soft);margin-top:18px;font-size:1.1rem}
+
+/* problems */
+.problems{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:2px;background:var(--line);border-radius:var(--r);overflow:hidden}
+.problem{background:var(--surface);padding:32px 28px}
+.problem strong{display:block;font-size:1.15rem;margin-bottom:8px;letter-spacing:-.01em}
+.problem p{color:var(--ink-soft);font-size:.98rem}
+.problem .n{font-size:.8rem;font-weight:600;color:var(--accent);margin-bottom:22px;display:block}
+
+/* process — dark ground */
+.dark{background:var(--dark);color:var(--dark-ink)}
+.dark .eyebrow{color:var(--accent-on-dark)}
+.dark .section-head p{color:var(--dark-soft)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;counter-reset:s}
+.step{border-top:1px solid rgba(169,179,204,.3);padding-top:26px;position:relative}
+.step::before{counter-increment:s;content:"0" counter(s);font-size:.85rem;color:var(--accent-on-dark);font-weight:600}
+.step h3{font-size:1.35rem;margin:14px 0 10px}
+.step p{color:var(--dark-soft);font-size:.98rem}
+.step .bar{position:absolute;top:-1px;left:0;height:2px;width:0;background:var(--accent-on-dark);transition:width 1.2s cubic-bezier(.2,.7,.2,1)}
+.step.in .bar{width:100%}
+@media(max-width:900px){.steps{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.steps{grid-template-columns:1fr}}
+
+/* pricing */
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.plan{background:var(--surface);border-radius:var(--r);padding:34px 30px;box-shadow:0 0 0 1px var(--line);display:flex;flex-direction:column}
+.plan--feat{background:var(--ink);color:#fff;box-shadow:none}
+.plan--feat .plan-note,.plan--feat li{color:#C9CFDC}
+.plan h3{font-size:1.25rem}
+.price{font-size:3rem;font-weight:650;letter-spacing:-.04em;margin:18px 0 4px}
+.price small{font-size:1rem;font-weight:500;letter-spacing:0;opacity:.7}
+.plan-note{color:var(--ink-soft);font-size:.95rem}
+.plan ul{list-style:none;padding:0;margin:26px 0 30px;display:grid;gap:10px;font-size:.97rem;color:var(--ink-soft)}
+.plan li{padding-left:24px;position:relative}
+.plan li::before{content:"";position:absolute;left:0;top:.55em;width:12px;height:7px;border-left:2px solid var(--accent);border-bottom:2px solid var(--accent);transform:rotate(-45deg)}
+.plan--feat li::before{border-color:var(--accent-on-dark)}
+.plan .btn{margin-top:auto;justify-content:center}
+.plan--feat .btn{background:#fff;color:var(--ink)}
+@media(max-width:900px){.plans{grid-template-columns:1fr}}
+
+/* promise */
+.promise{display:grid;grid-template-columns:1.1fr 1fr;gap:60px;align-items:center}
+.promise blockquote{font-size:clamp(1.7rem,3.4vw,2.6rem);line-height:1.15;letter-spacing:-.03em;font-weight:600}
+.promise ul{list-style:none;padding:0;display:grid;gap:18px}
+.promise li{background:var(--surface);border-radius:14px;padding:20px 22px;box-shadow:0 0 0 1px var(--line)}
+.promise li b{display:block}
+.promise li span{color:var(--ink-soft);font-size:.96rem}
+@media(max-width:900px){.promise{grid-template-columns:1fr}}
+
+/* contact */
+.contact{background:var(--accent);color:#fff;border-radius:28px;padding:clamp(40px,7vw,90px);display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:end}
+.contact h2{font-size:clamp(2.2rem,5vw,4rem)}
+.contact p{opacity:.9;margin-top:16px;max-width:44ch}
+.contact .btn{background:#fff;color:var(--accent)}
+@media(max-width:900px){.contact{grid-template-columns:1fr}}
+footer{padding:48px 0;color:var(--ink-soft);font-size:.9rem}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .8s ease, transform .8s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none}
+  .plane{transform:none!important}
+  .step .bar{width:100%;transition:none}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="logo" href="#top"><span class="logo-mark" aria-hidden="true"></span>Smileframe Studio</a>
+    <ul>
+      <li><a href="#why">Why</a></li>
+      <li><a href="#process">How it works</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a class="btn btn--primary" href="#contact">Get a free preview</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="plane plane--grid" data-depth="0.05" aria-hidden="true"></div>
+  <div class="plane plane--browser" data-depth="0.18" aria-hidden="true">
+    <div class="browser">
+      <div class="browser-bar"><i></i><i></i><i></i></div>
+      <div class="browser-body">
+        <div>
+          <div class="sk-title"></div>
+          <div class="sk-line" style="width:92%"></div>
+          <div class="sk-line" style="width:78%"></div>
+          <div class="sk-line" style="width:84%"></div>
+          <div class="sk-btn"></div>
+        </div>
+        <div class="sk-photo"></div>
+      </div>
+    </div>
+  </div>
+  <div class="plane plane--card" data-depth="0.32" aria-hidden="true">
+    <div class="stat-card"><b>24/7</b><span>Patients book online, even after hours</span></div>
+  </div>
+
+  <div class="wrap">
+    <div class="hero-copy">
+      <span class="eyebrow">Websites for independent dental practices</span>
+      <h1>See your new website <em>before</em> you pay a cent.</h1>
+      <p class="lead">We study your practice, build a modern, fast, mobile-first site, and send you a private preview. You only pay if you love it.</p>
+      <div class="hero-cta">
+        <a class="btn btn--primary" href="#contact">Request your free preview</a>
+        <a class="btn btn--ghost" href="#process">How it works</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section id="why">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Why practices switch</span>
+      <h2>Your website is your new front desk.</h2>
+      <p>Most new patients check your site before they call. These are the issues we fix most often.</p>
+    </div>
+    <div class="problems reveal">
+      <div class="problem"><span class="n">01</span><strong>Hard to use on a phone</strong><p>Tiny text, blocked zoom, buttons too small to tap. Most visits come from mobile.</p></div>
+      <div class="problem"><span class="n">02</span><strong>No easy way to book</strong><p>Patients want a clear "Book" button and a call button that's always in reach.</p></div>
+      <div class="problem"><span class="n">03</span><strong>Not linked from Google</strong><p>If your Google listing doesn't point to your site, patients land somewhere else.</p></div>
+      <div class="problem"><span class="n">04</span><strong>Looks like 2015</strong><p>Old template, stock photos, broken links. It quietly costs you trust.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="dark" id="process">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">How it works</span>
+      <h2>Four steps. No risk on your side.</h2>
+      <p>You see the finished direction first. Then you decide.</p>
+    </div>
+    <div class="steps">
+      <div class="step reveal"><span class="bar"></span><h3>We study your practice</h3><p>Your services, reviews, location and current site. No forms to fill.</p></div>
+      <div class="step reveal"><span class="bar"></span><h3>You get a private preview</h3><p>A working concept of your new homepage, on a private link.</p></div>
+      <div class="step reveal"><span class="bar"></span><h3>We finish it together</h3><p>Your photos, your team, your wording. Two rounds of changes included.</p></div>
+      <div class="step reveal"><span class="bar"></span><h3>Launch and care</h3><p>We go live on your domain and keep it fast, secure and up to date.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="pricing">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Pricing</span>
+      <h2>Clear, fixed prices.</h2>
+      <p>One-time build price. Optional monthly care plan. No long contracts.</p>
+    </div>
+    <div class="plans">
+      <div class="plan reveal">
+        <h3>Landing page</h3>
+        <div class="price">$600</div>
+        <p class="plan-note">One strong page for a new practice or a single service.</p>
+        <ul><li>Mobile-first design</li><li>Call and booking buttons</li><li>Google Maps and reviews section</li><li>Basic SEO setup</li></ul>
+        <a class="btn btn--ghost" href="#contact">Start with a preview</a>
+      </div>
+      <div class="plan plan--feat reveal">
+        <h3>Practice website</h3>
+        <div class="price">$1,200</div>
+        <p class="plan-note">Our most popular package for established practices.</p>
+        <ul><li>Up to 5 pages</li><li>Online booking integration</li><li>Services, team and insurance pages</li><li>Speed and accessibility check</li><li>Two rounds of changes</li></ul>
+        <a class="btn" href="#contact">Get my free preview</a>
+      </div>
+      <div class="plan reveal">
+        <h3>Care plan</h3>
+        <div class="price">$99<small>/month</small></div>
+        <p class="plan-note">We look after the site so you don't have to.</p>
+        <ul><li>Hosting and SSL</li><li>Small content edits</li><li>Updates and backups</li><li>Monthly health check</li></ul>
+        <a class="btn btn--ghost" href="#contact">Ask about care</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap promise">
+    <blockquote class="reveal">If you don't like the preview, you owe us nothing. Not a cent.</blockquote>
+    <ul class="reveal">
+      <li><b>You own everything</b><span>Your domain, your content, your code.</span></li>
+      <li><b>Fast delivery</b><span>Most sites launch within 2 weeks of approval.</span></li>
+      <li><b>One point of contact</b><span>You talk directly with the person building your site.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="contact" style="padding-top:0">
+  <div class="wrap">
+    <div class="contact reveal">
+      <div>
+        <h2>Want to see your practice's new website?</h2>
+        <p>Send us your practice name and city. We'll build a private preview and email you the link.</p>
+      </div>
+      <div><a class="btn" id="contact-link" href="mailto:hello@example.com?subject=Free%20website%20preview">Email us for a free preview</a></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap"><span>© <span id="y"></span> Smileframe Studio</span><span>Websites for independent dental practices · US · UK · Europe</span></div>
+</footer>
+
+<script>
+document.getElementById('y').textContent=new Date().getFullYear();
+const nav=document.getElementById('nav');
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const planes=[...document.querySelectorAll('.plane[data-depth]')];
+let ticking=false;
+function onScroll(){
+  nav.classList.toggle('scrolled',scrollY>20);
+  if(!reduce && innerWidth>900){planes.forEach(p=>{p.style.transform=`translate3d(0,${-scrollY*p.dataset.depth}px,0)`})}
+  ticking=false;
+}
+addEventListener('scroll',()=>{if(!ticking){requestAnimationFrame(onScroll);ticking=true}},{passive:true});
+if(!reduce){
+  addEventListener('pointermove',e=>{
+    if(innerWidth<=900)return;
+    const x=(e.clientX/innerWidth-.5), y=(e.clientY/innerHeight-.5);
+    planes.forEach(p=>{const d=p.dataset.depth*60;p.style.translate=`${x*d}px ${y*d}px`});
+  },{passive:true});
+}
+const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}}),{threshold:.15});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+onScroll();
+</script>
+</body>
+</html>
