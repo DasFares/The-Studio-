@@ -19,4 +19,4 @@ Websites for independent dental practices (US · UK · Europe).
 - GitHub Pages for the studio site and previews.
 - Live client sites: Cloudflare Pages (commercial use allowed), deployed from a client repo.
 
-Live: https://dasfares.github.io/The-Studio-/
+Live: https://smileframestudio.com/
