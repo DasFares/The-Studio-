@@ -13,7 +13,7 @@ Websites for independent dental practices (US · UK · Europe).
 
 ## To change
 - Studio name: search/replace "Smileframe Studio".
-- Contact email: replace `hello@example.com` in `index.html`.
+- Contact email: replace `faresdjebari@smileframestudio.com` in `index.html`.
 
 ## Hosting
 - GitHub Pages for the studio site and previews.
