@@ -171,6 +171,12 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
   .ps::before{width:calc(100% - 28px);transition:none}
   html{scroll-behavior:auto}
 }
+.work{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.work figure{margin:0;border:1px solid rgba(255,255,255,.08);border-radius:18px;overflow:hidden;background:rgba(255,255,255,.03)}
+.work img{display:block;width:100%;height:auto}
+.work figcaption{display:flex;flex-direction:column;gap:4px;padding:14px 16px}
+.work figcaption span{opacity:.6;font-size:.9em}
+@media(max-width:860px){.work{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -180,6 +186,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
     <a class="logo" href="#top"><span class="logo-mark" aria-hidden="true"></span>Smileframe</a>
     <ul>
       <li><a href="#why">Why</a></li>
+      <li><a href="#work">Work</a></li>
       <li><a href="#process">Process</a></li>
       <li><a href="#pricing">Pricing</a></li>
       <li><a href="#contact">Contact</a></li>
@@ -230,6 +237,21 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
       <div class="b b--b reveal"><span class="k">02 / Booking</span><h3>No easy way to book</h3><p>A clear "Book" button and a call button always in reach.</p></div>
       <div class="b b--c reveal"><span class="k">03 / Google</span><h3>Not linked from Google</h3><p>If your listing doesn't point to your site, patients land somewhere else.</p></div>
       <div class="b b--d reveal"><span class="k">04 / Trust</span><h3>Looks like 2015</h3><p>Old templates, stock photos and broken links quietly cost you trust, even with great reviews.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="work">
+  <div class="wrap">
+    <div class="head reveal">
+      <span class="tag">Recent work</span>
+      <h2>Sample homepages.</h2>
+      <p>Example designs built for fictional practices, so you can see the style. Your preview is built around your own practice.</p>
+    </div>
+    <div class="work">
+      <figure class="reveal"><img src="img/work-brightwater.jpg" alt="Sample homepage for Brightwater Dental Studio, a fictional practice, in blue" loading="lazy" width="960" height="600"><figcaption><b>Brightwater Dental Studio</b><span>Fictional sample · family practice</span></figcaption></figure>
+      <figure class="reveal"><img src="img/work-oakridge.jpg" alt="Sample homepage for Oakridge Family Dentistry, a fictional practice, in olive and gold" loading="lazy" width="960" height="600"><figcaption><b>Oakridge Family Dentistry</b><span>Fictional sample · neighbourhood dentist</span></figcaption></figure>
+      <figure class="reveal"><img src="img/work-harborview.jpg" alt="Sample homepage for Harborview Smiles, a fictional practice, in plum and pink" loading="lazy" width="960" height="600"><figcaption><b>Harborview Smiles</b><span>Fictional sample · cosmetic &amp; family</span></figcaption></figure>
     </div>
   </div>
 </section>
