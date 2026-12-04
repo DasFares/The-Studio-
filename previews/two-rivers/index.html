@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Concept preview · Two Rivers Dental Care redesign · by Smileframe Studio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --canvas:#F1F4F4; --surface:#FDFFFF; --ink:#12211F; --ink-soft:#4A5957;
+  --forest:#123C3A; --forest-2:#1A4F4C; --bone:#E3ECEA; --bone-soft:#B2C6C3;
+  --accent:#2E7FB8; --accent-light:#7BBDEB; --line:#D4DFDD;
+  --r:20px; --gutter:clamp(20px,5vw,64px); --section:clamp(72px,10vw,140px);
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:Archivo,system-ui,sans-serif;background:var(--canvas);color:var(--ink);line-height:1.6;font-size:1.0625rem;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 var(--gutter)}
+h1,h2,h3{line-height:1.02;letter-spacing:-.03em;text-wrap:balance;font-weight:700}
+p{text-wrap:pretty}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.eyebrow{font-size:.78rem;letter-spacing:.15em;text-transform:uppercase;font-weight:600;color:var(--accent)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;padding:.95em 1.5em;border-radius:999px;font-weight:600;text-decoration:none;border:0;font:inherit;font-weight:600;cursor:pointer;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn--accent{background:var(--accent);color:#fff}
+.btn--line{box-shadow:inset 0 0 0 1.5px currentColor;background:transparent}
+
+/* concept banner */
+.concept{background:#111;color:#f3f3f3;font-size:.86rem;text-align:center;padding:9px 16px;position:relative;z-index:40}
+.concept a{color:#7BBDEB}
+
+/* nav */
+nav{position:sticky;top:0;z-index:30;background:rgba(244,241,234,.92);backdrop-filter:blur(12px);border-bottom:1px solid transparent;transition:border-color .3s}
+nav.scrolled{border-color:var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px;gap:20px}
+.brand{text-decoration:none;line-height:1.1}
+.brand b{display:block;font-size:1.15rem;letter-spacing:-.02em}
+.brand span{font-size:.78rem;color:var(--ink-soft);letter-spacing:.04em}
+nav ul{display:flex;gap:26px;list-style:none;padding:0;font-size:.95rem}
+nav ul a{text-decoration:none;color:var(--ink-soft)}
+nav ul a:hover{color:var(--ink)}
+.nav-cta{display:flex;gap:10px;align-items:center}
+.nav-phone{font-weight:600;text-decoration:none;font-size:.95rem}
+@media(max-width:960px){nav ul,.nav-phone{display:none}}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding:clamp(56px,8vw,110px) 0 clamp(70px,9vw,120px)}
+.hero-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center;position:relative;z-index:2}
+.hero h1{font-size:clamp(2.7rem,6.4vw,5.6rem);margin:18px 0 22px}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero .lead{font-size:1.18rem;color:var(--ink-soft);max-width:46ch}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.trust{display:flex;align-items:center;gap:14px;margin-top:34px;font-size:.95rem;color:var(--ink-soft)}
+.stars{color:var(--accent);letter-spacing:2px;font-size:1.05rem}
+
+.stage{position:relative;aspect-ratio:1/1.02;max-width:540px;justify-self:end;width:100%}
+.layer{position:absolute;will-change:transform}
+.layer--back{inset:6% 0 0 8%;border-radius:48% 48% 28px 28px;background:var(--forest)}
+.layer--back::after{content:"";position:absolute;inset:0;border-radius:inherit;background:radial-gradient(circle at 30% 25%,rgba(240,168,90,.35),transparent 55%)}
+.layer--arc{inset:18% 6% auto 14%;height:58%}
+.layer--arc path{fill:none;stroke:var(--accent-light);stroke-width:7;stroke-linecap:round}
+.layer--panel{left:0;bottom:6%;width:62%;background:var(--surface);border-radius:var(--r);padding:22px 24px;box-shadow:0 30px 60px -24px rgba(22,35,29,.45)}
+.layer--panel small{color:var(--ink-soft);font-size:.82rem;letter-spacing:.06em;text-transform:uppercase}
+.layer--panel b{display:block;font-size:1.35rem;letter-spacing:-.02em;margin:4px 0 12px}
+.slots{display:flex;gap:8px;flex-wrap:wrap}
+.slots span{font-size:.85rem;padding:7px 12px;border-radius:999px;background:var(--bone);font-weight:600}
+.slots span.on{background:var(--forest);color:var(--bone)}
+.layer--chip{right:2%;top:10%;background:var(--accent);color:#fff;border-radius:16px;padding:14px 18px;font-weight:600;box-shadow:0 20px 40px -18px rgba(185,102,26,.7);font-size:.95rem;line-height:1.3}
+.layer--chip strong{display:block;font-size:1.8rem;letter-spacing:-.03em}
+@media(max-width:900px){
+  .hero-grid{grid-template-columns:1fr}
+  .stage{justify-self:center;max-width:420px;margin-top:10px}
+}
+
+/* quick actions */
+.quick{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:clamp(40px,6vw,72px);position:relative;z-index:3}
+.quick a{background:var(--surface);border-radius:16px;padding:22px;text-decoration:none;box-shadow:0 0 0 1px var(--line);transition:transform .2s, box-shadow .2s}
+.quick a:hover{transform:translateY(-3px);box-shadow:0 0 0 1.5px var(--accent)}
+.quick b{display:block;font-size:1.05rem}
+.quick span{font-size:.9rem;color:var(--ink-soft)}
+@media(max-width:900px){.quick{grid-template-columns:1fr 1fr}}
+
+section{padding:var(--section) 0}
+.head{max-width:640px;margin-bottom:52px}
+.head h2{font-size:clamp(2rem,4.4vw,3.4rem);margin-top:14px}
+.head p{color:var(--ink-soft);margin-top:16px;font-size:1.1rem}
+
+/* services */
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.svc-card{background:var(--surface);border-radius:var(--r);padding:32px 28px;box-shadow:0 0 0 1px var(--line)}
+.svc-card h3{font-size:1.45rem;margin-bottom:10px}
+.svc-card p{color:var(--ink-soft);font-size:.98rem}
+.svc-card ul{list-style:none;padding:0;margin-top:22px;display:flex;flex-wrap:wrap;gap:8px}
+.svc-card li{font-size:.88rem;padding:6px 12px;border-radius:999px;background:var(--bone);font-weight:500}
+@media(max-width:900px){.svc{grid-template-columns:1fr}}
+
+/* doctor — dark ground */
+.dark{background:var(--forest);color:var(--bone)}
+.dark .eyebrow{color:var(--accent-light)}
+.doc{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:center}
+.portrait{aspect-ratio:4/5;border-radius:200px 200px 24px 24px;background:linear-gradient(170deg,var(--forest-2),#0F2A21);position:relative;overflow:hidden;box-shadow:inset 0 0 0 1px rgba(239,233,220,.15)}
+.portrait span{position:absolute;inset:auto 0 28px;text-align:center;color:var(--bone-soft);font-size:.9rem}
+.portrait svg{position:absolute;inset:18% 18% auto;width:64%;opacity:.5}
+.doc h2{font-size:clamp(2rem,4.2vw,3.2rem);margin:14px 0 20px}
+.doc p{color:var(--bone-soft);max-width:52ch}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:32px}
+.fact{border-top:1px solid rgba(239,233,220,.2);padding-top:16px}
+.fact b{display:block;color:var(--bone)}
+.fact span{font-size:.93rem;color:var(--bone-soft)}
+@media(max-width:900px){.doc{grid-template-columns:1fr}.portrait{max-width:360px}}
+
+/* first visit */
+.visit{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;counter-reset:v}
+.visit div{position:relative;padding-top:56px}
+.visit div::before{counter-increment:v;content:counter(v);position:absolute;top:0;left:0;width:40px;height:40px;border-radius:50%;background:var(--forest);color:var(--bone);display:grid;place-items:center;font-weight:700}
+.visit h3{font-size:1.3rem;margin-bottom:8px}
+.visit p{color:var(--ink-soft)}
+@media(max-width:900px){.visit{grid-template-columns:1fr}}
+
+/* booking mock */
+.book{background:var(--surface);border-radius:28px;box-shadow:0 0 0 1px var(--line);display:grid;grid-template-columns:1fr 1.1fr;overflow:hidden}
+.book-info{padding:clamp(32px,5vw,60px);background:var(--bone)}
+.book-info h2{font-size:clamp(1.9rem,3.8vw,3rem);margin:14px 0 16px}
+.book-info p{color:var(--ink-soft)}
+.book-form{padding:clamp(32px,5vw,60px);display:grid;gap:18px;align-content:start}
+.book-form label{font-size:.88rem;font-weight:600;display:block;margin-bottom:6px}
+.choices{display:flex;flex-wrap:wrap;gap:8px}
+.choices button{font:inherit;font-size:.92rem;padding:10px 16px;border-radius:999px;border:1.5px solid var(--line);background:#fff;cursor:pointer}
+.choices button[aria-pressed="true"]{background:var(--forest);border-color:var(--forest);color:var(--bone)}
+.mock-note{font-size:.82rem;color:var(--ink-soft)}
+@media(max-width:900px){.book{grid-template-columns:1fr}}
+
+/* visit us */
+.visit-us{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.card{background:var(--surface);border-radius:var(--r);padding:32px;box-shadow:0 0 0 1px var(--line)}
+.card h3{font-size:1.3rem;margin-bottom:16px}
+.hours{display:grid;grid-template-columns:auto 1fr;gap:8px 24px;font-size:1rem}
+.hours dt{font-weight:600}
+.hours dd{color:var(--ink-soft);margin:0}
+@media(max-width:900px){.visit-us{grid-template-columns:1fr}}
+
+/* concept notes */
+.notes{background:#111;color:#eee;border-radius:24px;padding:clamp(28px,5vw,56px)}
+.notes h2{font-size:clamp(1.6rem,3vw,2.3rem);margin-bottom:10px}
+.notes p{color:#bbb;max-width:60ch}
+.notes ol{margin-top:24px;padding-left:1.2em;display:grid;gap:10px;color:#ddd}
+.notes .eyebrow{color:var(--accent-light)}
+
+footer{padding:48px 0 120px;font-size:.9rem;color:var(--ink-soft)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+/* mobile action bar */
+.mbar{position:fixed;left:12px;right:12px;bottom:12px;z-index:35;display:none;gap:10px;padding:10px;background:var(--forest);border-radius:999px;box-shadow:0 20px 40px -10px rgba(0,0,0,.4)}
+.mbar a{flex:1;text-align:center;padding:12px;border-radius:999px;font-weight:600;text-decoration:none;color:var(--bone)}
+.mbar a.book-now{background:var(--accent);color:#fff}
+@media(max-width:760px){.mbar{display:flex}.nav-cta .btn{display:none}.brand span{display:none}}
+.btn{white-space:nowrap}
+
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .8s ease, transform .8s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none}
+  .layer{transform:none!important;translate:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+
+<div class="concept" role="note">
+  Concept preview by Smileframe Studio. This is <strong>not</strong> the official website of Two Rivers Dental Care.
+  Official site: <a href="https://www.tworiversdentalcare.com/" rel="nofollow">tworiversdentalcare.com</a>
+</div>
+
+<nav id="nav" aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="#top"><b>Two Rivers Dental Care</b><span>Dr. Luke Fruchey, DDS · West Little Rock</span></a>
+    <ul>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#doctor">Meet Dr. Fruchey</a></li>
+      <li><a href="#first-visit">New patients</a></li>
+      <li><a href="#visit">Hours &amp; location</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a class="nav-phone" href="tel:+15016733905">(501) 673-3905</a>
+      <a class="btn btn--accent" href="#book">Book a visit</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Family-owned dentist in West Little Rock</span>
+      <h1>Family-owned. <em>Family-focused.</em></h1>
+      <p class="lead">Two Rivers Dental Care is owned by Dr. Luke Fruchey, a West Little Rock native who came home to fulfil his lifelong dream of caring for his own community.</p>
+      <div class="hero-cta">
+        <a class="btn btn--accent" href="#book">Request an appointment</a>
+        <a class="btn btn--line" href="tel:+15016733905">Call (501) 673-3905</a>
+      </div>
+      <div class="trust"><span class="stars" aria-hidden="true">★★★★★</span><span><b>4.9</b> on Google · 663 reviews</span></div>
+    </div>
+
+    <div class="stage" aria-hidden="true">
+      <div class="layer layer--back" data-depth="0.06"></div>
+      <svg class="layer layer--arc" data-depth="0.14" viewBox="0 0 400 220" preserveAspectRatio="none">
+        <path id="smile" d="M20 40 C 90 200, 310 200, 380 40"/>
+      </svg>
+      <div class="layer layer--chip" data-depth="0.3"><strong>All ages</strong>kids · teens · adults</div>
+      <div class="layer layer--panel" data-depth="0.22">
+        <small>Next available</small>
+        <b>Tuesday morning</b>
+        <div class="slots"><span>8:00</span><span class="on">9:30</span><span>11:00</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="quick">
+      <a href="#book"><b>Book online</b><span>Pick a time that suits you</span></a>
+      <a href="tel:+15016733905"><b>Call us</b><span>(501) 673-3905</span></a>
+      <a href="https://www.google.com/maps/search/?api=1&query=14810+Cantrell+Rd+Suite+150+Little+Rock+AR+72223" target="_blank" rel="noopener"><b>Get directions</b><span>14810 Cantrell Rd., Suite 150</span></a>
+      <a href="#first-visit"><b>New patients</b><span>Forms and first visit</span></a>
+    </div>
+  </div>
+</header>
+
+<section id="services">
+  <div class="wrap">
+    <div class="head reveal">
+      <span class="eyebrow">What we do</span>
+      <h2>Complete care, in one familiar place.</h2>
+      <p>From your child's first checkup to implants and veneers, the whole family can see the same trusted dentist.</p>
+    </div>
+    <div class="svc">
+      <article class="svc-card reveal">
+        <h3>General &amp; family</h3>
+        <p>Checkups and cleanings that keep small problems small, for every age.</p>
+        <ul><li>Family dentistry</li><li>Cleanings &amp; exams</li></ul>
+      </article>
+      <article class="svc-card reveal">
+        <h3>Cosmetic</h3>
+        <p>Brighter, straighter, more confident smiles with an artist's eye.</p>
+        <ul><li>Smile design</li><li>Invisalign</li><li>Zoom whitening</li></ul>
+      </article>
+      <article class="svc-card reveal">
+        <h3>Restorative</h3>
+        <p>Replace and repair teeth so they look, feel and work like your own.</p>
+        <ul><li>Dental implants</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="dark" id="doctor">
+  <div class="wrap doc">
+    <div class="portrait reveal">
+      <svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="38" r="20" fill="#E3ECEA"/><path d="M12 100c4-24 20-36 38-36s34 12 38 36" fill="#E3ECEA"/></svg>
+      <span>Dr. Fruchey's photo goes here</span>
+    </div>
+    <div class="reveal">
+      <span class="eyebrow">Meet your dentist</span>
+      <h2>Dr. Luke Fruchey, DDS</h2>
+      <p>A West Little Rock native, Dr. Fruchey founded Two Rivers to care for his neighbours, and plans to be here for his patients for the rest of his career.</p>
+      <div class="facts">
+        <div class="fact"><b>Owner</b><span>Dr. Luke Fruchey, founding dentist</span></div>
+        <div class="fact"><b>Roots</b><span>West Little Rock native</span></div>
+        <div class="fact"><b>Fridays</b><span>By appointment only</span></div>
+        <div class="fact"><b>Location</b><span>14810 Cantrell Rd., Suite 150</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="first-visit">
+  <div class="wrap">
+    <div class="head reveal">
+      <span class="eyebrow">New patients</span>
+      <h2>Your first visit, step by step.</h2>
+      <p>Nervous about the dentist? You're not alone. Here's exactly what happens.</p>
+    </div>
+    <div class="visit">
+      <div class="reveal"><h3>Book and fill your forms</h3><p>Request a time online or by phone, then complete the new patient packet at home.</p></div>
+      <div class="reveal"><h3>Exam and cleaning</h3><p>A gentle, thorough checkup with X-rays and a cleaning, at your pace.</p></div>
+      <div class="reveal"><h3>Your personal plan</h3><p>Your dentist explains what they found and your options, with clear costs before anything starts.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="book" style="padding-top:0">
+  <div class="wrap">
+    <div class="book reveal">
+      <div class="book-info">
+        <span class="eyebrow">Book a visit</span>
+        <h2>Request an appointment in under a minute.</h2>
+        <p>Choose what you need and when suits you. The team confirms by phone or text.</p>
+      </div>
+      <form class="book-form" onsubmit="event.preventDefault();this.querySelector('.mock-note').textContent='Demo only: in the live site this sends the request to the practice.'">
+        <div><label>I'm a…</label><div class="choices" data-group><button type="button" aria-pressed="true">New patient</button><button type="button" aria-pressed="false">Returning patient</button></div></div>
+        <div><label>Reason for visit</label><div class="choices" data-group><button type="button" aria-pressed="true">Checkup &amp; cleaning</button><button type="button" aria-pressed="false">Tooth pain</button><button type="button" aria-pressed="false">Cosmetic</button><button type="button" aria-pressed="false">Implants</button></div></div>
+        <div><label>Preferred time</label><div class="choices" data-group><button type="button" aria-pressed="true">Morning</button><button type="button" aria-pressed="false">Midday</button><button type="button" aria-pressed="false">Afternoon</button></div></div>
+        <button class="btn btn--accent" type="submit">Request appointment</button>
+        <p class="mock-note">Concept demo: this form is not connected.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section id="visit" style="padding-top:0">
+  <div class="wrap visit-us">
+    <div class="card reveal">
+      <h3>Hours</h3>
+      <dl class="hours">
+        <dt>Mon – Thu</dt><dd>8:00 am – 4:30 pm</dd>
+        <dt>Friday</dt><dd>Appointment only</dd>
+        <dt>Sat – Sun</dt><dd>Closed</dd>
+      </dl>
+    </div>
+    <div class="card reveal">
+      <h3>Location</h3>
+      <p><b>Two Rivers Dental Care</b><br>14810 Cantrell Rd., Suite 150<br>Little Rock, AR 72223</p>
+      <p style="margin-top:14px"><a href="tel:+15016733905">(501) 673-3905</a></p>
+      <p style="margin-top:22px"><a class="btn btn--line" href="https://www.google.com/maps/search/?api=1&query=14810+Cantrell+Rd+Suite+150+Little+Rock+AR+72223" target="_blank" rel="noopener">Open in Google Maps</a></p>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="notes reveal">
+      <span class="eyebrow">About this concept</span>
+      <h2>What this redesign improves</h2>
+      <p>Built by Smileframe Studio as a free, no-obligation preview for Two Rivers Dental Care. Content comes from the current public website and Google listing; photos and wording would be finalized together.</p>
+      <ol>
+        <li>Visible on Google: your current homepage carries a “noindex” tag, which tells search engines not to list it.</li>
+        <li>Phone, address and hours on the homepage, not only on the contact page.</li>
+        <li>Booking and calling are one tap away on every screen, including a sticky bar on phones.</li>
+        <li>Dr. Fruchey's hometown story front and center: it's what makes the practice different.</li>
+        <li>A real page title for Google (currently “Home | Two Rivers Dental Care”).</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap"><span>Concept preview · Not the official website of Two Rivers Dental Care</span><span>Design: Smileframe Studio</span></div>
+</footer>
+
+<div class="mbar" aria-label="Quick actions">
+  <a href="tel:+15016733905">Call</a>
+  <a class="book-now" href="#book">Book a visit</a>
+</div>
+
+<script>
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav');
+const layers=[...document.querySelectorAll('.layer[data-depth]')];
+const smile=document.getElementById('smile');
+const len=smile.getTotalLength();
+smile.style.strokeDasharray=len;
+smile.style.strokeDashoffset=reduce?0:len;
+let tick=false;
+function frame(){
+  nav.classList.toggle('scrolled',scrollY>10);
+  if(!reduce){
+    const p=Math.min(1,0.6+scrollY/500);
+    smile.style.strokeDashoffset=len*(1-p);
+    if(innerWidth>900)layers.forEach(l=>l.style.transform=`translate3d(0,${-scrollY*l.dataset.depth}px,0)`);
+  }
+  tick=false;
+}
+addEventListener('scroll',()=>{if(!tick){requestAnimationFrame(frame);tick=true}},{passive:true});
+if(!reduce){
+  addEventListener('pointermove',e=>{
+    if(innerWidth<=900)return;
+    const x=e.clientX/innerWidth-.5,y=e.clientY/innerHeight-.5;
+    layers.forEach(l=>{const d=l.dataset.depth*70;l.style.translate=`${x*d}px ${y*d}px`});
+  },{passive:true});
+  smile.style.transition='stroke-dashoffset 1.4s cubic-bezier(.2,.7,.2,1)';
+  setTimeout(()=>{frame();setTimeout(()=>smile.style.transition='none',1500)},150);
+}
+document.querySelectorAll('[data-group]').forEach(g=>g.addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b)return;
+  g.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+}));
+const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
