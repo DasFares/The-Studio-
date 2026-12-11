@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Concept preview · Palmfit Center · by Smileframe Studio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0B100D;--card:#131A15;--line:#24302A;--ink:#F1F5EE;--mut:#9BA89F;--lime:#C6F24E;--teal:#3FD1B4;--sand:#E8D9B5}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:Archivo,system-ui,sans-serif;line-height:1.5;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.banner{background:#000;color:#cfd6d0;font-size:13px;text-align:center;padding:8px 16px}
+.banner a{color:var(--lime);text-decoration:underline}
+header{position:sticky;top:0;z-index:20;background:rgba(11,16,13,.85);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:900;letter-spacing:.06em}
+.brand i{width:34px;height:34px;border-radius:10px;background:var(--lime);display:grid;place-items:center;color:#0B100D;font-style:normal;font-size:18px}
+.links{display:flex;gap:26px;font-size:15px;color:var(--mut)}
+.links a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:13px 22px;font-weight:700;font-size:15px;border:1px solid transparent;cursor:pointer}
+.btn-lime{background:var(--lime);color:#0B100D}
+.btn-ghost{border-color:#3A4A40;color:var(--ink)}
+.btn-wa{background:#25D366;color:#06210f}
+.hero{position:relative;overflow:hidden;padding:90px 0 70px}
+.hero:before{content:"";position:absolute;width:900px;height:900px;right:-300px;top:-380px;border-radius:50%;background:radial-gradient(circle,rgba(198,242,78,.22),transparent 62%)}
+.hero:after{content:"";position:absolute;width:700px;height:700px;left:-320px;bottom:-420px;border-radius:50%;background:radial-gradient(circle,rgba(63,209,180,.18),transparent 62%)}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+.tag{display:inline-block;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--lime);font-weight:600}
+h1{font-size:clamp(46px,7vw,92px);line-height:.95;font-weight:900;letter-spacing:-.03em;margin:18px 0 22px;text-transform:uppercase}
+h1 em{font-style:normal;color:var(--lime)}
+.lead{font-size:19px;color:#C9D2CB;max-width:560px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.proof{display:flex;gap:26px;margin-top:34px;color:var(--mut);font-size:14px;flex-wrap:wrap}
+.proof b{display:block;color:var(--ink);font-size:24px;font-weight:800}
+.stack{display:grid;gap:14px}
+.pill{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px 24px;display:flex;gap:18px;align-items:center}
+.pill .ic{width:54px;height:54px;border-radius:16px;display:grid;place-items:center;font-size:26px;flex:none}
+.pill h3{font-size:19px}
+.pill p{color:var(--mut);font-size:14px}
+section{padding:80px 0}
+.head{max-width:640px;margin-bottom:40px}
+h2{font-size:clamp(32px,4.4vw,52px);line-height:1.02;letter-spacing:-.02em;font-weight:900;margin-top:12px;text-transform:uppercase}
+h2 em{font-style:normal;color:var(--lime)}
+.head p{color:var(--mut);margin-top:14px;font-size:17px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:30px;display:flex;flex-direction:column;gap:14px;min-height:340px;position:relative;overflow:hidden}
+.card .big{font-size:44px}
+.card h3{font-size:24px;font-weight:800;text-transform:uppercase}
+.card ul{list-style:none;display:grid;gap:9px;color:#C9D2CB}
+.card li:before{content:"→ ";color:var(--lime)}
+.card .glow{position:absolute;right:-60px;bottom:-60px;width:220px;height:220px;border-radius:50%;filter:blur(10px);opacity:.35}
+.strip{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.strip div{border:1px solid var(--line);border-radius:20px;padding:22px;background:#0F1511}
+.strip b{display:block;font-size:17px;margin-bottom:4px}
+.strip span{color:var(--mut);font-size:14px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.hours{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:30px}
+.hours dl{display:grid;grid-template-columns:1fr auto;gap:12px 20px;margin-top:18px;font-size:17px}
+.hours dt{color:var(--mut)}
+.hours dd{font-weight:700}
+.map{border-radius:26px;overflow:hidden;border:1px solid var(--line);background:linear-gradient(135deg,#16211A,#0F1511);padding:30px;display:flex;flex-direction:column;justify-content:space-between;gap:20px}
+.map .addr{font-size:26px;font-weight:800}
+.contact{display:grid;gap:10px}
+.notes{background:#0F1511;border:1px dashed #3A4A40;border-radius:26px;padding:30px}
+.notes ol{margin:16px 0 0 20px;display:grid;gap:8px;color:#C9D2CB}
+footer{border-top:1px solid var(--line);padding:30px 0 110px;color:var(--mut);font-size:14px}
+.mbar{display:none}
+@media(max-width:900px){
+ .hero .wrap,.split{grid-template-columns:1fr}
+ .grid3,.strip{grid-template-columns:1fr}
+ .links{display:none}
+ .nav .btn{display:none}
+ .hero{padding:56px 0 40px}
+ .mbar{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:30;gap:8px;background:#141B16;border:1px solid var(--line);border-radius:999px;padding:6px}
+ .mbar a{flex:1;text-align:center;padding:14px;border-radius:999px;font-weight:700;font-size:15px}
+}
+</style>
+</head>
+<body>
+<div class="banner">Concept preview by Smileframe Studio. This is <b>not</b> the official website of Palmfit Center. Instagram: <a href="https://www.instagram.com/palmfit_center/" rel="nofollow">@palmfit_center</a></div>
+
+<header><div class="wrap nav">
+  <a class="brand" href="#"><i>✦</i>PALMFIT CENTER</a>
+  <nav class="links"><a href="#univers">Nos espaces</a><a href="#activites">Activités</a><a href="#horaires">Horaires</a><a href="#contact">Contact</a></nav>
+  <a class="btn btn-lime" href="tel:+213560888460">Appeler</a>
+</div></header>
+
+<section class="hero"><div class="wrap">
+  <div>
+    <span class="tag">Ouled Fayet · Alger</span>
+    <h1>Sport, beauté <em>&amp; bien-être.</em></h1>
+    <p class="lead">Un seul lieu pour vous entraîner, nager et vous détendre : musculation et cardio sur équipements Technogym, cours collectifs, piscine, hammam, sauna et spa.</p>
+    <div class="cta">
+      <a class="btn btn-lime" href="tel:+213560888460">📞 0560 888 460</a>
+      <a class="btn btn-wa" href="https://wa.me/213661550725">WhatsApp</a>
+      <a class="btn btn-ghost" href="#horaires">Horaires &amp; accès</a>
+    </div>
+    <div class="proof">
+      <div><b>4,5 ★</b>166 avis Google</div>
+      <div><b>44K</b>abonnés Instagram</div>
+      <div><b>7h – 23h</b>du samedi au jeudi</div>
+    </div>
+  </div>
+  <div class="stack">
+    <div class="pill"><div class="ic" style="background:rgba(198,242,78,.14)">🏋️</div><div><h3>Salle de sport</h3><p>Cardio, musculation, cours collectifs</p></div></div>
+    <div class="pill"><div class="ic" style="background:rgba(63,209,180,.14)">🏊</div><div><h3>Piscine</h3><p>Aquagym, aquabike, natation</p></div></div>
+    <div class="pill"><div class="ic" style="background:rgba(232,217,181,.14)">🪷</div><div><h3>Spa &amp; beauté</h3><p>Hammam, sauna, massages, soins visage</p></div></div>
+  </div>
+</div></section>
+
+<section id="univers"><div class="wrap">
+  <div class="head"><span class="tag">Nos espaces</span><h2>Trois univers, <em>une adresse.</em></h2><p>Tout ce qu'il faut pour se dépasser, puis récupérer, sans changer d'endroit.</p></div>
+  <div class="grid3">
+    <div class="card"><div class="big">🏋️</div><h3>Sport &amp; coaching</h3><ul><li>Cardio et musculation</li><li>Équipements Technogym dernière génération</li><li>Cours collectifs</li><li>Conseils technique et posture</li></ul><div class="glow" style="background:var(--lime)"></div></div>
+    <div class="card"><div class="big">🏊</div><h3>Piscine</h3><ul><li>Aquagym</li><li>Aquabike</li><li>Natation</li></ul><div class="glow" style="background:var(--teal)"></div></div>
+    <div class="card"><div class="big">🪷</div><h3>Spa &amp; beauté</h3><ul><li>Hammam &amp; sauna</li><li>Massages relaxants, profonds et sportifs</li><li>Hydrafacial, Kobido, Starvac</li><li>Espace VIP sur rendez-vous</li></ul><div class="glow" style="background:var(--sand)"></div></div>
+  </div>
+</div></section>
+
+<section id="activites" style="padding-top:0"><div class="wrap">
+  <div class="strip">
+    <div><b>Cours collectifs</b><span>Une énergie, un objectif, une équipe</span></div>
+    <div><b>Soins hommes</b><span>Massages, stretching, pressothérapie</span></div>
+    <div><b>Hammam &amp; sauna</b><span>Relaxation profonde, service privilégié</span></div>
+    <div><b>Spa VIP</b><span>Hommes et femmes, sur rendez-vous</span></div>
+  </div>
+</div></section>
+
+<section id="horaires"><div class="wrap split">
+  <div class="hours">
+    <span class="tag">Horaires</span>
+    <h2 style="font-size:38px">Ouvert <em>7 jours sur 7.</em></h2>
+    <dl>
+      <dt>Samedi – Jeudi</dt><dd>7h00 – 23h00</dd>
+      <dt>Vendredi</dt><dd>15h00 – 20h00</dd>
+    </dl>
+  </div>
+  <div class="map" id="contact">
+    <div><span class="tag">Nous trouver</span><p class="addr" style="margin-top:12px">Palmfit Center<br>Ouled Fayet, Alger</p></div>
+    <div class="contact">
+      <a class="btn btn-lime" href="tel:+213560888460">📞 0560 888 460</a>
+      <a class="btn btn-wa" href="https://wa.me/213661550725">WhatsApp · 0661 55 07 25</a>
+      <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&query=Palmfit+Center+Ouled+Fayet" rel="nofollow">Itinéraire Google Maps</a>
+    </div>
+  </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <div class="notes">
+    <span class="tag">À propos de ce concept</span>
+    <p style="margin-top:10px;color:var(--mut)">Maquette gratuite et sans engagement réalisée par Smileframe Studio pour Palmfit Center, à partir de vos informations publiques (Instagram et Google). Photos, tarifs et textes seraient finalisés avec vous.</p>
+    <ol>
+      <li>Les clients qui vous cherchent sur Google trouvent un vrai site, pas seulement Instagram.</li>
+      <li>Appel et WhatsApp en un clic, sur chaque écran du téléphone.</li>
+      <li>Horaires, adresse et itinéraire toujours à jour, au même endroit.</li>
+      <li>Une page par univers (sport, piscine, spa) pour les abonnements et les tarifs.</li>
+      <li>Version arabe et réservation spa en ligne possibles.</li>
+    </ol>
+  </div>
+</div></section>
+
+<footer><div class="wrap">Concept par <a href="https://smileframestudio.com/studio" style="color:var(--lime)">Smileframe Studio</a> · Pas le site officiel de Palmfit Center.</div></footer>
+
+<div class="mbar"><a href="tel:+213560888460" style="color:var(--ink)">Appeler</a><a href="https://wa.me/213661550725" style="background:#25D366;color:#06210f">WhatsApp</a></div>
+</body>
+</html>
