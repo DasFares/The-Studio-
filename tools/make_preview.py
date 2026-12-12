@@ -458,6 +458,178 @@ CLINICS.update({
   ),
 })
 
+CALL = lambda p: [("Office hours", f"Call {p}")]
+TAP = "Booking and calling are one tap away on every screen, including a sticky bar on phones."
+ZOOM = "Pinch-to-zoom is allowed on phones (the current site blocks it, which hurts accessibility)."
+
+CLINICS.update({
+  "ward": dict(
+    name="Ward Family Dentistry", short="Ward",
+    sub="Dr. Brett Ward, DDS · Springfield, MO", official="https://wardsmiles.com/", official_label="wardsmiles.com",
+    phone="(417) 887-2441", tel="+14178872441",
+    street="3082 S. Delaware Ave.", city="Springfield, MO 65804", maps="3082+S+Delaware+Ave+Springfield+MO+65804",
+    rating="4.9", reviews="295",
+    palette=("#F2F4F1", "#FEFFFD", "#162019", "#4C5A50", "#173F33", "#1F5243", "#E6ECE6", "#B6C7BD", "#C78A1C", "#F1C35C", "#D6DED7"),
+    eyebrow="General, cosmetic &amp; restorative dentist in Springfield",
+    h1="We take the time <em>to explain.</em>",
+    lead="A comfortable, welcoming practice for every member of your family. We get to know you, explain your treatment options clearly and help you make wise decisions for your oral health.",
+    nav_doc="Meet Dr. Ward", doc_eyebrow="Meet your dentist", doc_name="Dr. Brett Ward, DDS", portrait="Dr. Ward's photo goes here",
+    doc_p="Dr. Ward earned his dental degree at the UMKC School of Dentistry in 2014, after a microbiology degree at Missouri State. He has owned his practice since 2014 and welcomes new patients of all ages.",
+    facts=[("Dental school", "UMKC School of Dentistry, 2014"), ("Undergraduate", "Missouri State University, microbiology, 2010"),
+           ("Owner since", "August 2014"), ("Location", "3082 S. Delaware Ave., Springfield")],
+    svc=(["Preventive treatments", "Checkups for the whole family"], ["Cosmetic treatments"], ["Restorative treatments", "Orthodontic treatments"]),
+    hours=CALL("(417) 887-2441"),
+    notes=["Your Springfield office front and center: the current site shows only the Buffalo address and phone.",
+           "Visible on Google: your current homepage carries a “noindex” tag, which tells search engines not to list it.",
+           "A real page title for Google (the current homepage is titled “wardsmiles |”).",
+           ZOOM, TAP],
+  ),
+  "olson": dict(
+    name="Olson Family Dental", short="Olson",
+    sub="Dr. Scott Olson · Springfield, MO", official="https://www.springfielddentist.net/", official_label="springfielddentist.net",
+    phone="(417) 823-4900", tel="+14178234900",
+    street="1036 W. Battlefield", city="Springfield, MO 65807", maps="1036+W+Battlefield+Springfield+MO+65807",
+    rating="4.8", reviews="81",
+    palette=("#F1F4F6", "#FFFFFF", "#0F1E2B", "#4A5866", "#0E3550", "#134566", "#E4EBF0", "#B3C3D0", "#1F8FC4", "#6CC8EE", "#D5DEE5"),
+    eyebrow="Family dentist on West Battlefield since 1998",
+    h1="We don't rush. <em>We take the time.</em>",
+    lead="Since 1998, Dr. Olson has set aside extra time with each patient for personal care and real answers to your questions. Patients of all ages are welcome.",
+    nav_doc="Meet Dr. Olson", doc_eyebrow="Meet your dentist", doc_name="Dr. Scott Olson", portrait="Dr. Olson's photo goes here",
+    doc_p="Dr. Olson focuses his continuing education on planning and placing dental implants and bone grafts, and uses 3D imaging for greater precision.",
+    facts=[("In Springfield", "Since 1998"), ("Implants", "3D imaging for precise placement"),
+           ("Comfort", "Oral conscious sedation"), ("Payment", "Delta Dental in-network · CareCredit")],
+    svc=(["Checkups &amp; cleanings", "Sealants &amp; fluoride", "Tooth-colored fillings", "Emergency care"],
+         ["Porcelain veneers", "Teeth whitening", "Dental bonding"],
+         ["Dental implants", "All-on-4", "Crowns &amp; bridges", "Root canals", "Dentures"]),
+    hours=CALL("(417) 823-4900"),
+    notes=["No outdated notices: the homepage still shows a COVID-19 message saying the office is open for emergencies only.",
+           "No typos in the header (today it reads “Welcoming New &amp; Exisiting Patients!”).",
+           ZOOM, "A current footer (it still says © 2016).", TAP],
+  ),
+  "papagayo": dict(
+    name="Dr. Rolando Papagayo, DDS, PC", short="Papagayo",
+    sub="Family &amp; cosmetic dentistry · Springfield, MO", official="https://www.drpapagayo.com/", official_label="drpapagayo.com",
+    phone="(417) 883-8448", tel="+14178838448",
+    street="640 W. Republic Rd., Suite 124", city="Springfield, MO 65807", maps="640+W+Republic+Rd+Suite+124+Springfield+MO+65807",
+    rating="4.8", reviews="277",
+    palette=("#F5F2EC", "#FFFDF9", "#1D1A16", "#5A544B", "#1F3B3A", "#295150", "#ECE6DA", "#BFC7C2", "#D0642B", "#F29A62", "#DED7CA"),
+    eyebrow="General &amp; family dentist in Springfield",
+    h1="Know your options, <em>then smile.</em>",
+    lead="We have always put patient education first: clear answers about your treatment options and oral health, with the highest quality of care for you and your family.",
+    nav_doc="Meet the dentists", doc_eyebrow="Meet your dentists", doc_name="Dr. Rolando R. Papagayo &amp; Dr. Ben Tehrani", portrait="Team photo goes here",
+    doc_p="Dr. Papagayo's practice now includes Dr. Ben Tehrani, who provides crowns, bridges, dentures and veneers along with all aspects of general and family dentistry.",
+    facts=[("Approach", "Patient education first"), ("Newest dentist", "Dr. Ben Tehrani"),
+           ("Cosmetic", "Power whitening, veneers, porcelain crowns"), ("Location", "640 W. Republic Rd., Suite 124")],
+    svc=(["General dentistry", "Family dentistry"], ["In-office power whitening", "Porcelain veneers"], ["Full porcelain crowns", "Bridges", "Dentures"]),
+    hours=CALL("(417) 883-8448"),
+    notes=["Made for phones: the current site has no mobile layout and sends phone visitors to a separate older page.",
+           "Outdated Google+ link removed (Google closed Google+ in 2019).",
+           "Image descriptions for screen readers and Google (images are currently labeled like “1.jpg”).",
+           TAP, "Dr. Tehrani introduced properly, not only in a short news note."],
+  ),
+  "fox-grape": dict(
+    name="Fox Grape Family Dentistry", short="Fox Grape",
+    sub="Dr. Howard Shayne &amp; Dr. Cole Duncan · Springfield, MO", official="https://foxgrapefamilydentistry.com/", official_label="foxgrapefamilydentistry.com",
+    phone="(417) 882-3335", tel="+14178823335",
+    street="3250 E. Battlefield St.", city="Springfield, MO 65804", maps="3250+E+Battlefield+St+Springfield+MO+65804",
+    rating="5.0", reviews="610",
+    palette=("#F6F2F2", "#FFFDFD", "#231A1E", "#5F5257", "#40263A", "#56324E", "#F0E5E8", "#D1BCC5", "#B04A7A", "#EC8DB8", "#E3D5DA"),
+    eyebrow="Family dentistry in Springfield since 1993",
+    h1="Whole-health dentistry <em>for all ages.</em>",
+    lead="Comfortable, personalized care for every stage of life, focused on long-term oral health, sleep wellness and beautiful smiles. Serving the 417 community since 1993.",
+    nav_doc="Meet the dentists", doc_eyebrow="Meet your dentists", doc_name="Dr. Howard Shayne &amp; Dr. Cole Duncan", portrait="Team photo goes here",
+    doc_p="Dr. Shayne, known as Dr. H, has more than 37 years of experience and taught at Baylor College of Dentistry. Dr. Duncan focuses on airway-focused sleep dentistry and early orthodontic care for children.",
+    facts=[("Since", "1993, in Springfield"), ("Dr. Shayne", "Baylor College of Dentistry · Dallas VA residency"),
+           ("Dr. Duncan", "Airway &amp; sleep dentistry, early orthodontics"), ("Location", "3250 E. Battlefield St.")],
+    svc=(["Exams &amp; cleanings", "Digital X-rays", "Tooth-colored fillings", "Extractions", "Nitrous oxide"],
+         ["Whitening", "Veneers", "Icon treatment", "Invisalign"],
+         ["Dental implants", "Same-day ceramic crowns", "Airway &amp; snoring care", "Myofunctional therapy"]),
+    hours=[("Mon – Thu", "7:00 am – 3:00 pm"), ("Fri – Sun", "Call (417) 882-3335")],
+    notes=["Secure HTTPS with a valid certificate (the current site's certificate failed our check, which can trigger browser warnings).",
+           "A homepage description for Google (there isn't one today).",
+           "Image descriptions for screen readers and Google (17 of 22 homepage images have none).",
+           "No typos in the main copy (today: “the health of your mouth can effect”).", TAP],
+  ),
+  "south-city": dict(
+    name="South City Dental", short="South City",
+    sub="Since 1998 · South Springfield, MO", official="https://thesouthcitydental.com/", official_label="thesouthcitydental.com",
+    phone="(417) 887-4021", tel="+14178874021",
+    street="3550 S. Campbell", city="Springfield, MO 65807", maps="3550+S+Campbell+Ave+Springfield+MO+65807",
+    rating="4.8", reviews="260",
+    palette=("#F3F2EE", "#FFFFFB", "#152033", "#4E5869", "#14294A", "#1C3660", "#ECE7DC", "#B8C0CE", "#C4572F", "#F08A5D", "#DCD6C9"),
+    eyebrow="Your South Springfield dental office",
+    h1="Friendly care, <em>since 1998.</em>",
+    lead="Preventive, restorative and cosmetic dentistry in a friendly office atmosphere, serving the Springfield area since 1998.",
+    nav_doc="Our practice", doc_eyebrow="Meet the practice", doc_name="South City Dental", portrait="Team photo goes here",
+    doc_p="South City Dental mixes compassion, comfort and innovation to deliver a broad range of dental services, from Invisalign to implants and TMJ treatment.",
+    facts=[("Since", "1998, in South Springfield"), ("Insurance", "Delta Dental, Aetna, Cigna, MetLife, Guardian and more"),
+           ("Forms", "New patient forms online"), ("Location", "3550 S. Campbell")],
+    svc=(["Dental exams", "Fluoride treatments", "Sealants", "Emergency dentistry"], ["Invisalign", "Porcelain crowns"],
+         ["Dental implants", "Endodontics", "Oral surgery", "Periodontics", "TMJ treatment", "Dentures &amp; partials"]),
+    hours=[("Mon – Thu", "8:00 am – 5:00 pm"), ("Fri – Sun", "Closed")],
+    notes=["A clear services menu (today a “Nixa” entry sits among the treatments).", ZOOM,
+           "One email address everywhere (the site shows a Gmail address, but one email link opens a different address).",
+           TAP, "Invisalign and implants given their own space, where new patients look first."],
+  ),
+  "greater-springfield": dict(
+    name="Greater Springfield Dentistry", short="Greater Springfield",
+    sub="Dr. Brett Durbin, DDS &amp; Dr. Cody Thress, DDS · Springfield, MO", official="https://greaterspringfielddentistry.com/", official_label="greaterspringfielddentistry.com",
+    phone="(417) 862-4192", tel="+14178624192",
+    street="2235 E. Kearney St.", city="Springfield, MO 65803", maps="2235+E+Kearney+St+Springfield+MO+65803",
+    rating="5.0", reviews="254",
+    palette=("#F2F3F6", "#FDFEFF", "#161A24", "#4C5263", "#1D2A4A", "#283A63", "#E5E8F0", "#B9C0D3", "#3C6FD6", "#86A8F2", "#D7DBE5"),
+    eyebrow="Locally owned dentist for the Greater Ozarks",
+    h1="Feel the <em>hometown difference.</em>",
+    lead="A locally owned and operated practice with a listening, collaborative style of care and comprehensive dentistry for our Greater Ozarks community.",
+    nav_doc="Meet the dentists", doc_eyebrow="Meet your dentists", doc_name="Dr. Brett Durbin &amp; Dr. Cody Thress", portrait="Team photo goes here",
+    doc_p="Dr. Durbin is a native of the Springfield area and is passionate about bringing his knowledge and skills to his home community, together with Dr. Thress and a skilled, kind team.",
+    facts=[("Ownership", "Locally owned and operated"), ("Dr. Durbin", "Springfield-area native"),
+           ("Style", "Listening, collaborative care"), ("Location", "2235 E. Kearney St.")],
+    svc=(["Cleanings &amp; exams", "Fillings", "Root canals", "Extractions", "Digital scans"], ["Teeth whitening", "Veneers", "Invisalign"],
+         ["Dental implants", "Porcelain crowns", "Bridges", "Inlays &amp; onlays", "Dentures"]),
+    hours=[("Mon – Thu", "8:00 am – 5:00 pm"), ("Friday", "By appointment only"), ("Sat – Sun", "Call (417) 862-4192")],
+    notes=["A working “Text Us” button: today it points at an email address, so it can't open a text on phones.",
+           "One clear set of hours (the homepage lists Monday to Friday 8am to 5pm and also Friday by appointment only).",
+           "A homepage description for Google (there isn't one today).",
+           "Image descriptions for screen readers and Google (18 of 19 homepage images have none).", TAP],
+  ),
+  "springfield-kids": dict(
+    name="Springfield Kids Dental", short="Springfield Kids",
+    sub="Pediatric dentistry · Springfield, MO", official="https://springfieldkidsdental.com/", official_label="springfieldkidsdental.com",
+    phone="(417) 567-8227", tel="+14175678227",
+    street="1802 W. Kearney St.", city="Springfield, MO 65803", maps="1802+W+Kearney+St+Springfield+MO+65803",
+    rating="4.9", reviews="413",
+    palette=("#F3F1EE", "#FFFEFC", "#1C1A1F", "#56535C", "#2E2547", "#3C3160", "#EBE6DF", "#C2BCD0", "#C25B3F", "#EE9374", "#DDD7CF"),
+    eyebrow="Pediatric dentist in Springfield, MO",
+    h1="Plant your roots <em>with us.</em>",
+    lead="Our priority is making sure your child has a pleasant dental experience, with a warm, friendly team trained to relate to kids and explain everything.",
+    nav_doc="Meet the dentists", doc_eyebrow="Meet your dentists", doc_name="Dr. Owens &amp; Dr. Bullock", portrait="Team photo goes here",
+    doc_p="Experienced pediatric dentists and members of the American Academy of Pediatric Dentistry. Pediatric dentistry is their passion and their specialty.",
+    facts=[("Specialty", "Pediatric dentistry"), ("Members", "American Academy of Pediatric Dentistry"),
+           ("First visit", "Around age 1"), ("Comfort", "Laughing gas and sedation options")],
+    svc=(["Infant dental care", "Exams &amp; cleanings", "Growth &amp; development"], ["Laughing gas", "Sedation dentistry"],
+         ["Emergency dentistry", "Lip &amp; tongue tie releases"]),
+    hours=[("Mon – Thu", "8:00 am – 4:00 pm"), ("Friday", "8:00 am – 3:00 pm")],
+    notes=["A real page title for Google (today it reads “The Best Dental Offices” after your name).", ZOOM, TAP,
+           "Phone, address and hours shown once, cleanly (the current header repeats them several times).",
+           "Your 4.9 rating from 413 Google reviews up front, where parents look first."],
+    extra={
+      "<h3>General &amp; family</h3>": "<h3>Healthy smiles</h3>",
+      "<h3>Cosmetic</h3>": "<h3>Comfort</h3>",
+      "<p>Brighter, straighter, more confident smiles with an artist's eye.</p>": "<p>Gentle options to help nervous kids feel at ease.</p>",
+      "<h3>Restorative</h3>": "<h3>Special care</h3>",
+      "<p>Replace and repair teeth so they look, feel and work like your own.</p>": "<p>Quick help when something hurts, and care as your child grows.</p>",
+      "<p>From your child's first checkup to implants and veneers, the whole family can see the same trusted dentist.</p>": "<p>From a first visit around age 1 through the growing years, care made just for kids.</p>",
+      "<strong>All ages</strong>kids · teens · adults": "<strong>Just for kids</strong>infants · children",
+      "Cosmetic</button>": "First visit</button>",
+      "Implants</button>": "Emergency</button>",
+    },
+  ),
+})
+
+SPRINGFIELD = ["ward", "olson", "papagayo", "fox-grape", "south-city", "greater-springfield", "springfield-kids"]
+
+
 def render(slug, c):
     h = TEMPLATE
     old_pal = ["#F4F1EA", "#FFFDF8", "#16231D", "#4D5B53", "#173B2F", "#1F4A3B", "#EFE9DC", "#BFC9C1", "#B9661A", "#F0A85A", "#DDD6C7"]
@@ -499,7 +671,7 @@ def render(slug, c):
     for o, n in c.get("extra", {}).items():
         assert o in h, (slug, o)
         h = h.replace(o, n)
-    leftover = [w for w in ("Nellis", "518-6305", "Delaware") if w in h]
+    leftover = [w for w in ("Nellis", "518-6305", "Delaware") if w in h and w not in c["street"]]
     assert not leftover, (slug, leftover)
     out = ROOT / "previews" / slug / "index.html"
     out.parent.mkdir(parents=True, exist_ok=True)
@@ -507,5 +679,6 @@ def render(slug, c):
     print("built", out.relative_to(ROOT))
 
 if __name__ == "__main__":
-    for slug, c in CLINICS.items():
-        render(slug, c)
+    import sys
+    for slug in (sys.argv[1:] or CLINICS):
+        render(slug, CLINICS[slug])
