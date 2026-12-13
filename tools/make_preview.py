@@ -812,6 +812,29 @@ CLINICS.update({
 
 GULF = ["alpha-clinic", "bently", "roots-dental", "dr-ghassan", "lazord", "green-health", "zain-dental"]
 
+CLINICS["hatley"] = dict(
+    name="Hatley Family Dentistry", short="Hatley",
+    sub="Dr John Hatley, DDS · West Little Rock", official="https://www.instagram.com/hatleyfamilydentistry/", official_label="@hatleyfamilydentistry",
+    phone="(501) 225-4128", tel="+15012254128",
+    street="9501 N. Rodney Parham Rd.", city="Little Rock, AR 72227", maps="9501+N+Rodney+Parham+Rd+Little+Rock+AR+72227",
+    rating="5.0", reviews="454",
+    palette=("#F2F3F6", "#FDFEFF", "#161A24", "#4C5263", "#1D2A4A", "#283A63", "#E5E8F0", "#B9C0D3", "#3C6FD6", "#86A8F2", "#D7DBE5"),
+    eyebrow="Family dentist in West Little Rock",
+    h1="Five-star care. <em>Now online.</em>",
+    lead="Hatley Family Dentistry cares for whole families on North Rodney Parham Road, with a team patients rate a perfect 5.0 on Google.",
+    nav_doc="Meet the team", doc_eyebrow="Meet the team", doc_name="Dr John Hatley, DDS", portrait="Team photo goes here",
+    doc_p="A family practice where the same team sees parents and kids, and has earned 454 five-star Google reviews.",
+    facts=[("Rating", "5.0 from 454 Google reviews"), ("For", "The whole family, kids to grandparents"),
+           ("Team", "Dr John Hatley and team"), ("Location", "9501 N. Rodney Parham Rd.")],
+    svc=(["Checkups &amp; cleanings", "Family dentistry"], ["Smile care"], ["Restorative care"]),
+    hours=[("Office hours", "Call (501) 225-4128")],
+    notes=["A real website: today patients who search for you only find your Google listing, with no site to click.",
+           "Booking and calling are one tap away on every screen, including a sticky bar on phones.",
+           "Your 454 five-star reviews used as the main trust signal.",
+           "A place for office closures and holiday hours, which today only appear on Instagram.",
+           "Services and new-patient info, so people know what to expect before they call."],
+    extra={"Official site:": "Instagram:", "<h3>Cosmetic</h3>": "<h3>Smiles</h3>"},
+)
 
 def render(slug, c):
     h = TEMPLATE
